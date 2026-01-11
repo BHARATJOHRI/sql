@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Top 50 SQL Interview Questions & Answers</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root {
+  --primary: #2563eb;
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: #fff;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.qno {
+  font-weight: bold;
+  color: var(--primary);
+  font-size: 0.9rem;
+}
+
+.question {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 6px 0;
+}
+
+.answer {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Top 50 SQL Interview Questions & Answers</h1>
+  <p>Simple explanations • Interview focused • Beginner friendly</p>
+</header>
+
+<div class="container">
+
+<div class="card"><div class="qno">1</div><div class="question">What is SQL?</div><div class="answer">SQL stands for Structured Query Language. It is used to communicate with relational databases. SQL helps store, retrieve, update, and delete data. It is widely used in database applications.</div></div>
+
+<div class="card"><div class="qno">2</div><div class="question">What are the types of SQL commands?</div><div class="answer">SQL commands are categorized into DDL, DML, DCL, TCL, and DQL. DDL defines structure, DML manipulates data. DCL controls access, TCL manages transactions. DQL retrieves data using SELECT.</div></div>
+
+<div class="card"><div class="qno">3</div><div class="question">What is a Database?</div><div class="answer">A database is an organized collection of data. It stores data in tables for easy access. Databases reduce redundancy. They support data consistency and security.</div></div>
+
+<div class="card"><div class="qno">4</div><div class="question">What is a Table?</div><div class="answer">A table stores data in rows and columns. Rows represent records, columns represent attributes. Tables organize data logically. They are basic units of a database.</div></div>
+
+<div class="card"><div class="qno">5</div><div class="question">What is a Primary Key?</div><div class="answer">A primary key uniquely identifies each record in a table. It does not allow null values. Each table can have only one primary key. It ensures data integrity.</div></div>
+
+<div class="card"><div class="qno">6</div><div class="question">What is a Foreign Key?</div><div class="answer">A foreign key creates a link between two tables. It refers to the primary key of another table. It maintains referential integrity. Prevents invalid data entry.</div></div>
+
+<div class="card"><div class="qno">7</div><div class="question">What is a Candidate Key?</div><div class="answer">A candidate key is an attribute that can uniquely identify records. A table may have multiple candidate keys. One is chosen as the primary key. Others are alternate keys.</div></div>
+
+<div class="card"><div class="qno">8</div><div class="question">What is a Composite Key?</div><div class="answer">A composite key is formed using two or more columns. Together they uniquely identify a record. Used when single column is insufficient. Common in junction tables.</div></div>
+
+<div class="card"><div class="qno">9</div><div class="question">What is a Super Key?</div><div class="answer">A super key is a set of one or more columns that uniquely identify rows. It may contain extra attributes. All candidate keys are super keys. Used to ensure uniqueness.</div></div>
+
+<div class="card"><div class="qno">10</div><div class="question">What is NULL?</div><div class="answer">NULL represents missing or unknown data. It is not equal to zero or empty string. NULL requires special handling in queries. Comparisons with NULL use IS NULL.</div></div>
+
+<div class="card"><div class="qno">11</div><div class="question">What is Normalization?</div><div class="answer">Normalization organizes data to reduce redundancy. It improves data integrity. Data is divided into related tables. Normal forms define rules.</div></div>
+
+<div class="card"><div class="qno">12</div><div class="question">What is Denormalization?</div><div class="answer">Denormalization combines tables to improve performance. It increases redundancy intentionally. Used in read-heavy systems. Trades consistency for speed.</div></div>
+
+<div class="card"><div class="qno">13</div><div class="question">What is 1NF?</div><div class="answer">First Normal Form ensures atomic values in columns. No repeating groups are allowed. Each column contains single values. It is the base level of normalization.</div></div>
+
+<div class="card"><div class="qno">14</div><div class="question">What is 2NF?</div><div class="answer">Second Normal Form removes partial dependency. It follows 1NF. Non-key attributes depend on full primary key. Mainly used with composite key.</div></div>
+
+<div class="card"><div class="qno">15</div><div class="question">What is 3NF?</div><div class="answer">Third Normal Form removes transitive dependency. It follows 2NF. Non-key attributes depend only on primary key. Improves consistency.</div></div>
+
+<div class="card"><div class="qno">16</div><div class="question">What is BCNF?</div><div class="answer">BCNF is a stronger version of 3NF. Every determinant must be a candidate key. It removes certain anomalies. Used in complex designs.</div></div>
+
+<div class="card"><div class="qno">17</div><div class="question">What is DDL?</div><div class="answer">DDL stands for Data Definition Language. It defines database structure. Commands include CREATE, ALTER, and DROP. Changes schema.</div></div>
+
+<div class="card"><div class="qno">18</div><div class="question">What is DML?</div><div class="answer">DML stands for Data Manipulation Language. It modifies table data. Commands include INSERT, UPDATE, DELETE. Works on records.</div></div>
+
+<div class="card"><div class="qno">19</div><div class="question">What is DQL?</div><div class="answer">DQL stands for Data Query Language. It retrieves data from database. SELECT is main command. Used for queries.</div></div>
+
+<div class="card"><div class="qno">20</div><div class="question">What is DCL?</div><div class="answer">DCL controls database access. Commands include GRANT and REVOKE. Used for security. Manages permissions.</div></div>
+
+<div class="card"><div class="qno">21</div><div class="question">What is TCL?</div><div class="answer">TCL manages transactions. Commands include COMMIT and ROLLBACK. Ensures consistency. Controls transaction flow.</div></div>
+
+<div class="card"><div class="qno">22</div><div class="question">What is a View?</div><div class="answer">A view is a virtual table created from a query. It does not store data physically. Used for security and simplicity. Helps abstraction.</div></div>
+
+<div class="card"><div class="qno">23</div><div class="question">What is an Index?</div><div class="answer">An index improves query performance. It speeds up data retrieval. Works like a book index. Uses extra storage.</div></div>
+
+<div class="card"><div class="qno">24</div><div class="question">What is a Clustered Index?</div><div class="answer">A clustered index sorts table data physically. Only one allowed per table. Improves range queries. Alters data order.</div></div>
+
+<div class="card"><div class="qno">25</div><div class="question">What is a Non-Clustered Index?</div><div class="answer">Non-clustered index stores pointers to data. Does not change physical order. Multiple allowed. Improves lookup speed.</div></div>
+
+<div class="card"><div class="qno">26</div><div class="question">What is a Transaction?</div><div class="answer">A transaction is a group of SQL operations. Executed as a single unit. Follows ACID properties. Ensures consistency.</div></div>
+
+<div class="card"><div class="qno">27</div><div class="question">What is ACID Property?</div><div class="answer">ACID stands for Atomicity, Consistency, Isolation, Durability. Ensures reliable transactions. Prevents data corruption. Essential for DBMS.</div></div>
+
+<div class="card"><div class="qno">28</div><div class="question">What is a Join?</div><div class="answer">Join combines rows from multiple tables. Based on related columns. Used for meaningful data retrieval. Multiple join types exist.</div></div>
+
+<div class="card"><div class="qno">29</div><div class="question">What is Inner Join?</div><div class="answer">Inner join returns matching records. Non-matching rows are excluded. Most commonly used join. Improves accuracy.</div></div>
+
+<div class="card"><div class="qno">30</div><div class="question">What is Left Join?</div><div class="answer">Left join returns all rows from left table. Matches from right table included. Unmatched return NULL. Useful for optional relations.</div></div>
+
+<div class="card"><div class="qno">31</div><div class="question">What is Right Join?</div><div class="answer">Right join returns all rows from right table. Matches from left included. Others return NULL. Opposite of left join.</div></div>
+
+<div class="card"><div class="qno">32</div><div class="question">What is Full Join?</div><div class="answer">Full join returns all records from both tables. Includes matching and non-matching rows. Missing values filled with NULL.</div></div>
+
+<div class="card"><div class="qno">33</div><div class="question">What is Subquery?</div><div class="answer">A subquery is a query inside another query. Used for complex logic. Can return single or multiple values. Improves flexibility.</div></div>
+
+<div class="card"><div class="qno">34</div><div class="question">What is Stored Procedure?</div><div class="answer">A stored procedure is a set of SQL statements stored in database. Improves performance and security. Accepts parameters. Reduces network traffic.</div></div>
+
+<div class="card"><div class="qno">35</div><div class="question">What is Trigger?</div><div class="answer">A trigger executes automatically on events like INSERT, UPDATE, or DELETE. Used to enforce rules and auditing.</div></div>
+
+<div class="card"><div class="qno">36</div><div class="question">What is Cursor?</div><div class="answer">A cursor processes rows one by one. Used in complex operations. Provides row-level control. Used in stored procedures.</div></div>
+
+<div class="card"><div class="qno">37</div><div class="question">What is Constraint?</div><div class="answer">A constraint enforces rules on data. Ensures data integrity. Types include NOT NULL, UNIQUE, CHECK. Prevents invalid data.</div></div>
+
+<div class="card"><div class="qno">38</div><div class="question">What is UNIQUE Constraint?</div><div class="answer">UNIQUE ensures distinct values in a column. Prevents duplicates. Allows one NULL. Used for identifiers.</div></div>
+
+<div class="card"><div class="qno">39</div><div class="question">What is NOT NULL Constraint?</div><div class="answer">NOT NULL prevents NULL values. Ensures mandatory data. Improves data completeness.</div></div>
+
+<div class="card"><div class="qno">40</div><div class="question">What is CHECK Constraint?</div><div class="answer">CHECK limits allowed values. Ensures valid data. Example: age > 18. Used for validation.</div></div>
+
+<div class="card"><div class="qno">41</div><div class="question">What is DEFAULT Constraint?</div><div class="answer">DEFAULT assigns value automatically when no value is provided. Improves consistency.</div></div>
+
+<div class="card"><div class="qno">42</div><div class="question">What is GROUP BY?</div><div class="answer">GROUP BY groups rows by column values. Used with aggregate functions. Helps summarize data.</div></div>
+
+<div class="card"><div class="qno">43</div><div class="question">What is HAVING?</div><div class="answer">HAVING filters grouped data. Used with GROUP BY. Works like WHERE for aggregate results.</div></div>
+
+<div class="card"><div class="qno">44</div><div class="question">Difference between WHERE and HAVING</div><div class="answer">WHERE filters rows before grouping. HAVING filters after grouping. WHERE cannot use aggregates, HAVING can.</div></div>
+
+<div class="card"><div class="qno">45</div><div class="question">What is ORDER BY?</div><div class="answer">ORDER BY sorts query results in ascending or descending order. Improves readability.</div></div>
+
+<div class="card"><div class="qno">46</div><div class="question">What is DISTINCT?</div><div class="answer">DISTINCT removes duplicate values. Used with SELECT. Shows unique data.</div></div>
+
+<div class="card"><div class="qno">47</div><div class="question">What is UNION?</div><div class="answer">UNION combines results of multiple queries and removes duplicates.</div></div>
+
+<div class="card"><div class="qno">48</div><div class="question">What is UNION ALL?</div><div class="answer">UNION ALL combines query results including duplicates. Faster than UNION.</div></div>
+
+<div class="card"><div class="qno">49</div><div class="question">What is Alias?</div><div class="answer">Alias gives a temporary name to a column or table. Improves readability. Defined using AS keyword.</div></div>
+
+<div class="card"><div class="qno">50</div><div class="question">Why use SQL?</div><div class="answer">SQL is easy to learn and use. It manages large datasets efficiently. Supports data security and integrity. Used in almost all applications.</div></div>
+
+</div>
+
+<footer>
+© 2026 | SQL Interview Preparation
+</footer>
+
+</body>
+</html>
